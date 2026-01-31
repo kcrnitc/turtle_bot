@@ -4,11 +4,11 @@ A ROS 2 package for TurtleBot3 that searches and navigates to red balls using Li
 
 ## Features
 
-- **LiDAR-based Ball Detection**: Uses laser scan data to detect and locate red balls
+- **LiDAR and Camera based Ball Detection**: Uses laser camera to detect and laser scan to locate red balls
 - **Autonomous Navigation**: Robot autonomously rotates to search and moves toward detected balls
 - **Front-mounted Camera**: TurtleBot3 equipped with front-facing camera for visual feedback
 - **Gazebo Integration**: Complete simulation setup with empty world environment
-- **Ball Spawning Service**: Automatically spawns red balls in the simulation
+
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ A ROS 2 package for TurtleBot3 that searches and navigates to red balls using Li
 
 ```bash
 cd ~/turtle_ws/src
-git clone <repository_url> turtle_search
+git clone https://github.com/kcrnitc/turtle_bot.git turtle_search
 cd ~/turtle_ws
 colcon build --packages-select turtle_search
 source install/setup.bash
@@ -43,10 +43,9 @@ This will:
 
 ### Robot Behavior
 
-- **Search Mode**: Robot rotates in place scanning for balls with LiDAR
+- **Search Mode**: Robot rotates in place scanning for balls with LiDAR and Camera
 - **Approach Mode**: When ball detected, robot moves toward it
 - **Stop Condition**: Robot stops when within 0.5m of the ball
-- **Continuous Operation**: After reaching a ball, continues searching for more
 
 ## Topics
 
@@ -89,8 +88,22 @@ turtle_search/
 - Complete sensor suite including LiDAR and camera
 - Self-contained URDF with all necessary materials and plugins
 
+## Repository
+
+**GitHub Repository:** https://github.com/kcrnitc/turtle_bot
+
 ## Troubleshooting
 
 - Ensure all TurtleBot3 dependencies are installed
 - Check that Gazebo launches properly
 - Verify camera and LiDAR topics are publishing data
+
+## Contributing
+
+Feel free to submit issues and pull requests on the GitHub repository.
+
+## License
+
+This project is open source. Please check the repository for license details.
+
+
