@@ -4,7 +4,7 @@ A ROS 2 package for TurtleBot3 that searches and navigates to red balls using Li
 
 ## Features
 
-- **LiDAR and Camera based Ball Detection**: Uses laser camera to detect and laser scan to locate red balls
+- **LiDAR and Camera based Ball Detection**: Uses camera to detect and laser scan to locate red balls
 - **Autonomous Navigation**: Robot autonomously rotates to search and moves toward detected balls
 - **Front-mounted Camera**: TurtleBot3 equipped with front-facing camera for visual feedback
 - **Gazebo Integration**: Complete simulation setup with empty world environment
